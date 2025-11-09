@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <title>A.K.U.H 🏥</title>
+    <style>
+        .img{
+            display: block;
+            margin: auto;
+        }
+        .main{
+            background-color: white;
+            border-radius: 10px;
+            padding: 10px;
+            margin-left: 100px;
+            margin-right: 100px;
+            margin-top: 50px;
+            box-shadow: 0.5px 0.5px 3px 0.2px;
+        }
+        .text{
+            font-family: "Outfit", sans-serif;
+            font-optical-sizing: auto;
+            color: rgb(255, 82, 8);
+            
+  
+        }
+        .heading{
+            font-family: "Outfit", sans-serif;
+            font-optical-sizing: auto;
+            color: rgb(255, 82, 8);
+            text-align: center;
+            text-shadow: 1px 1px 1px black;
+        }
+        .Field{
+            font-family: "Outfit", sans-serif;
+            font-optical-sizing: auto;
+            color: rgb(255, 255, 255);
+            text-align: center;
+            border-radius: 20px;
+            background: linear-gradient(135deg,rgba(252, 189, 111, 1) 0%, rgba(250, 75, 75, 1) 100%);
+            border: none;
+            padding: 6px;
+        }
+        .buttonz{
+            padding: 10px;
+            border-radius: 10px;
+            border: none;
+            background: linear-gradient(135deg,rgba(252, 189, 111, 1) 0%, rgba(250, 75, 75, 1) 100%);
+            color:white;
+            width: 100px;
+            box-shadow: 0.3px 0.4px 0.2px 0.2px black;
+            
+        }
+    </style>
+</head>
+<body style="background: radial-gradient(circle,rgba(255, 225, 191, 1) 0%, rgba(194, 112, 112, 1) 100%);">
+
+	<!-- MANAV -->
+    <img class="img" src="AKU.png" width="500px" height="100px">
+    <div class="main">
+        <h1 class="heading">PATIENT FORM</h1>
+        <hr>
+        <br>
+        <label class="text">Patient's Name</label>
+        <input class="Field" type=" text">
+        <label class="text">Patient's Surname</label>
+        <input class="Field" type=" text">
+        <br>
+        <br>
+        <label class="text">Patient's Adress</label>
+        <input style="width: 1100px;" class="Field" type=" text">
+        <br>
+        <br>
+        <label class="text">Phone number</label>
+        <input style="width: 200px;" class="Field" type=" text" value="+92">
+        <br>
+        <br>
+        <label class="text">Male</label>
+        <input type="radio" name="female">
+        <label class="text">Female</label>
+        <input type="radio" name="female">
+        <br>
+        <br>
+        <label class="text">Age</label>
+        <select>
+            <option>Child</option>
+            <option>Teen</option>
+            <option>Adult</option>
+            <option>Elderly</option>
+        </select>
+        <p class="text">Note: Please note that the booking date of your appointment is variable, due to unforseen cicumstances there could be delays or cancellation. Please call before arriving</p>
+        <h3 class="heading" style="text-align: left;">APPOINTMENT</h3>
+        <input style="background: linear-gradient(135deg,rgba(252, 189, 111, 1) 0%, rgba(250, 75, 75, 1) 100%)" type="date" class="field">
+        <br>
+        <br>
+        <button class="buttonz">Submit</button>
+        <button class="buttonz">Help?</button>
+    
+    
+    </div>
+    <br>
+    <p class="heading" style="text-align: center;">Contact: 021 - 111 911 911</p>
+
+    
+</body>
+</html>
